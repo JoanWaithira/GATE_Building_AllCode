@@ -1,0 +1,18 @@
+id,meter,point_id,description,unit_energy,unit_power
+12533444,BuildingMain,p101,Overall consumption of the building,kWh,W
+12533441,OVK,p102,Ventilation systems,kWh,W
+12341528,3D_LED,p103,LED Wall,kWh,W
+12341143,TAC_Elevator,p104,Elevator and control systems,kWh,W
+14054494,OutsideLighting_1,p105,Exterior lighting circuits 1,kWh,W
+14054493,OutsideLighting_2,p106,Exterior lighting circuits 2,kWh,W
+12341145,VehicleCharging_1,p108,Electric vehicle charging station 1,kWh,W
+12341147,VehicleCharging_2,p107,Electric vehicle charging station 2,kWh,W
+12533439,AirConditioner_1,p201,Air conditioning 1 for server room,kWh,W
+12533452,AirConditioner_2,p202,Air conditioning 2 for server room,kWh,W
+14054495,Circuit_7,p203,Circuit 7,kWh,W
+14054500,Circuit_8,p204,Circuit 8,kWh,W
+14054496,Circuit_9,p205,Circuit 9,kWh,W
+14054492,Circuit_10,p206,Circuit 10,kWh,W
+14054499,Circuit_11,p207,Circuit 11,kWh,W
+14054497,Circuit_12,p208,Circuit 12,kWh,W
+12341150,Boiler_Circuit_6,p301,Building’s heating boiler system,kWh,W

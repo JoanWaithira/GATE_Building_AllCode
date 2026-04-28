@@ -1,0 +1,25 @@
+circuit_id,forecast_timestamp,forecast_value,step_ahead,generated_at,model_type,model_version,resolution
+global,2026-04-21 00:00:00+00:00,72646.21649355532,1,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 01:00:00+00:00,72481.69062698784,2,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 02:00:00+00:00,73181.04569181803,3,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 03:00:00+00:00,74268.79974076313,4,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 04:00:00+00:00,73485.60479325193,5,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 05:00:00+00:00,72445.46914976231,6,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 06:00:00+00:00,70592.68023797938,7,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 07:00:00+00:00,68833.91517001999,8,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 08:00:00+00:00,65994.12404230653,9,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 09:00:00+00:00,64358.10193231477,10,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 10:00:00+00:00,64478.60997905392,11,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 11:00:00+00:00,63614.08340162451,12,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 12:00:00+00:00,63452.26902858571,13,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 13:00:00+00:00,64681.934753254995,14,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 14:00:00+00:00,67126.07157315046,15,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 15:00:00+00:00,68557.18803221209,16,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 16:00:00+00:00,69922.16623205111,17,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 17:00:00+00:00,70743.26294425614,18,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 18:00:00+00:00,70904.86162103502,19,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 19:00:00+00:00,71013.13504421007,20,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 20:00:00+00:00,71152.9416542555,21,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 21:00:00+00:00,71533.61634567549,22,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 22:00:00+00:00,71349.89961252037,23,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h
+global,2026-04-21 23:00:00+00:00,71444.84679134758,24,2026-04-21 08:06:13.237980+00:00,extra_trees,global_best_short_hourly_model,1h

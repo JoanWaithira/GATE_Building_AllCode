@@ -23,7 +23,7 @@ import { fetchElectricityForCircuits } from "../services/gateBuildingRepository.
 import { toSofiaDateString } from "../utils/timeUtils.js";
 import { ROLE_ROOM_MAP, GATE_ROOM_TO_ROOM_NUMBER, GATE_ROOM_TO_ROOM_NUMBERS } from "../utils/roomDataUtils.js";
 
-const ION_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJlNDgxNjNjYS1kMTY1LTRhOTQtODFiZC1mYWMyNzY4OWVjN2YiLCJpZCI6MzQzOTQwLCJpYXQiOjE3NTg2MzQ0MTR9.pQiAchoUyxCsz38HgMWMnBs4ua7xTKPcbTE2s5EnbK4";
+const ION_TOKEN = import.meta.env.VITE_ION_TOKEN || "ADD_key_here_for_cesium_ion_access_or_set_VITE_ION_TOKEN_env_variable";
 const I3S_URL = "https://tiles-eu1.arcgis.com/XYGfXK4rEYwaj5A0/arcgis/rest/services/Gate_export_20241104_r23_reduced_20241114_notex/SceneServer";
 const GEOJSON_URL = "/floorplans/Floorplan_polygon_4326.geojson";
 const WORLD_IMAGERY_URL = "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer";
@@ -135,39 +135,6 @@ const ALERT_THRESHOLDS = {
   humidity_hi: { op: "gt", value: 65, color: "#06B6D4" },
 };
 
-// function generateReplayData(circuitId) {
-//   const profiles = {
-//     main: { base: 18000, peak: 42000, peakHour: 10 },
-//     circuit6boiler: { base: 3200, peak: 8500, peakHour: 7 },
-//     circuit7: { base: 400, peak: 2800, peakHour: 11 },
-//     elevator: { base: 600, peak: 3200, peakHour: 9 },
-//     circuit8: { base: 2100, peak: 4800, peakHour: 14 },
-//     circuit9: { base: 1800, peak: 5200, peakHour: 10 },
-//     circuit10: { base: 2400, peak: 6100, peakHour: 13 },
-//     circuit11: { base: 1600, peak: 3900, peakHour: 10 },
-//     circuit12: { base: 900, peak: 2200, peakHour: 12 },
-//     airconditioner1: { base: 1200, peak: 7800, peakHour: 14 },
-//     airconditioner2: { base: 1100, peak: 7200, peakHour: 15 },
-//     outsidelighting1: { base: 320, peak: 640, peakHour: 20 },
-//     outsidelighting2: { base: 320, peak: 640, peakHour: 20 },
-//     vehiclecharging1: { base: 0, peak: 7200, peakHour: 18 },
-//     vehiclecharging2: { base: 0, peak: 7200, peakHour: 19 },
-//     "3DLED": { base: 800, peak: 2400, peakHour: 10 },
-//     ovk: { base: 3000, peak: 9000, peakHour: 8 },
-//   };
-//   const p = profiles[circuitId] || { base: 1000, peak: 4000, peakHour: 10 };
-
-//   return Array.from({ length: 96 }, (_, i) => {
-//     const hour = i / 4;
-//     const nightScale = hour < 6 || hour > 22 ? 0.15 : 1;
-//     const bell = Math.exp(-0.5 * Math.pow((hour - p.peakHour) / 3, 2));
-//     const noise = 0.88 + Math.random() * 0.24;
-//     const watts = Math.round((p.base + (p.peak - p.base) * bell) * nightScale * noise);
-//     const hh = String(Math.floor(hour)).padStart(2, "0");
-//     const mm = ["00", "15", "30", "45"][i % 4];
-//     return { time: `${hh}:${mm}`, hour, watts };
-//   });
-// }
 
 function normalizeCircuitId(raw) {
   if (raw == null) return "";
@@ -238,12 +205,7 @@ const humidityToColor = (v) =>
     { t: 1,   r: 59,  g: 130, b: 246 },
   ]);
 
-const occupancyToColor = (v) =>
-  interpolateColorStops(v / 10, [
-    { t: 0,   r: 240, g: 240, b: 240 },
-    { t: 0.5, r: 251, g: 146, b: 60  },
-    { t: 1,   r: 239, g: 68,  b: 68  },
-  ]);
+
 
 const HEATMAP_METRICS = [
   { key: "temperature", icon: "🌡", label: "Temp" },
